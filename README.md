@@ -28,11 +28,11 @@
 以下のプロンプトを Coding Agent に丸投げしてみてください。
 
 ```
-以下は、カレントディレクトリが github.com/ciceroaware/tsf4-experiment-guide またはその fork であることを想定しています。
-
 このリポジトリでは、TSF1 API の上に実装されたDLLを用いて、TSF4のテキスト編集プロトコルの独自実装を試みることで、OOP型のIMEで重要なリモートテキスト編集プロトコルの知見を高めることを目的としています。
 
-背景としては [docs/tsf3_tsf4.md](docs/tsf3_tsf4.md) となります。参照されている "Remote Desktop Protocol: Text Input Virtual Channel Extension" は、以下のページで PDF および DOCX 方式で公開されています。機械処理しやすい方を参照してください。
+背景としては [docs/tsf3_tsf4.md](docs/tsf3_tsf4.md) となります。なお、この文章はカレントディレクトリが github.com/ciceroaware/tsf4-experiment-guide またはその fork であることを想定して書かれました。プロンプトだけ貼り付けられている場合は、[オリジナルの該当ファイル](https://github.com/ciceroaware/tsf4-experiment-guide/blob/main/docs/tsf3_tsf4.md) で代用してしてください。
+
+参照されている "Remote Desktop Protocol: Text Input Virtual Channel Extension" は、以下のページで PDF および DOCX 方式で公開されています。機械処理しやすい方を参照してください。
  * https://learn.microsoft.com/en-us/openspecs/windows_protocols/MS-WINPROTLP/e36c976a-6263-42a8-b119-7a3cc41ddd2a
 `Windows.UI.Input.Preview.Text` に関して、ローカルの Windows SDK により新しい定義が見つかった場合、新しい方を優先してください。
 
