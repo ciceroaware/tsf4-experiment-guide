@@ -1,0 +1,96 @@
+# OS / Editor / IDE
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# C / C++ / Visual Studio / MSBuild
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+ARM/
+ARM64/
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+*.exe
+*.pch
+*.ipch
+*.idb
+*.res
+*.aps
+*.tlog
+*.lastbuildstate
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+*.opendb
+*.sdf
+*.opensdf
+*.tlb
+*.tlh
+*.tli
+
+# Build systems / Tooling (CMake, Ninja, Bazel, vcpkg, clangd)
+build/
+out/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+install_manifest.txt
+compile_commands.json
+.ninja_deps
+.ninja_log
+.cache/
+vcpkg_installed/
+bazel-*
+
+# C# / .NET
+[Bb]in/
+[Oo]bj/
+*.nupkg
+*.snupkg
+*.csproj.user
+TestResults/
+packages/
+.nuget/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Rust
+target/
+
+# Go
+*.test
+*.out
+
+# Logs, traces & temporary files
+*.log
+*.dmp
+*.etl
+*.tmp
+*.bak
