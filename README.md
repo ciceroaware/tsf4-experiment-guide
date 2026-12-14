@@ -1,13 +1,12 @@
-# TSF4 探検ガイド
+# 作って学ぶ TSF4 Preview API
 
 プロセス分離が進んでいないと思われがちな Windows の IME 実装ですが、1st party IME に関しては既に分離が完了しています (TSF3)。
 
 この仕組みは長らく非公開 API という状態が続いていましたが、2025 年 7 月 公開の [Windows SDK 10.0.26100.4654](https://learn.microsoft.com/en-us/windows/apps/windows-sdk/release-notes#build-100261004654) で `Windows.UI.Input.Preview.Text` としてついに姿を現しました (TSF4)。
 
-とはいえ、同 API は Limited Access Feature に分類され (2026年12 月時点) 、使用するには Microsoft への届け出と許可が必要です。
+同 API は Limited Access Feature に分類され (2026年12 月時点) 、使用するには Microsoft への届け出と許可が必要です。
 とはいえ 25 年ぶりぐらいの Windows IME API の大更新です。手元で今すぐ何か試してみたいという方もいらっしゃるでしょう。
-そこでお勧めしたいのが、`Windows.UI.Input.Preview.Text` の API をもとに、プロセス分離型 IME の何が難しいのかを公開済みの API (TSF1) の上で実験してみることです。
-作ってみる過程で、プロセスをまたぐテキスト編集の何が難しいのかが良く分かりますし、うまく動けば TSF4 の一般リリースを待つことなく自作 IME を新しいテキスト編集モデルの上で動かす実験も可能になります。
+そこでお勧めしたいのが、公開済みの API (TSF1) の上に `Windows.UI.Input.Preview.Text` と同型の API を再実装してみるという実験です。作ってみる過程で、プロセスをまたぐテキスト編集の何が難しいのかが良く分かりますし、うまく動けば TSF4 の一般リリースを待つことなく自作 IME を新しいテキスト編集モデルの上で構築することも可能になります。
 
 という流れから、お手元の Coding Agent と気軽に実験を始められるサンプルプロンプトを用意してみました。
 面白い実験結果が得られたら、ぜひ fork の形で研究結果を公開したり、自作の IME への統合に挑戦してみてください。
